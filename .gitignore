@@ -1,0 +1,5 @@
+*.tar.gz
+.env
+.cache/
+Thumbs.db
+.pytest_cache/
