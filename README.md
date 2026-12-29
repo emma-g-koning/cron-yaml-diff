@@ -1,0 +1,1 @@
+Compares old and new crontab definitions stored in YAML config env vars without external dependencies and prints a Markdown diff table.
